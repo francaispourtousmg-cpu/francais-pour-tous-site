@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Français pour tous — Mianara frantsay amin'ny teny malagasy</title>
+<meta name="description" content="École de français en ligne pour les Malgaches : leçons avec explications en malagasy, prononciation audio, flashcards, quiz, test de niveau et bibliothèque de livres A1–C2.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B2A4A">
+<meta property="og:title" content="Français pour tous"><meta property="og:description" content="Lesona frantsay mazava, dikany malagasy, quiz ary boky A1–C2."><meta property="og:type" content="website">
+<style>
+:root{--bg:#FAF5EA;--card:#fff;--ink:#1B2A4A;--red:#7B1E2B;--beige:#E8D9BC;--ok:#1d6b3a;--bad:#a3262f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121826;--card:#1c2538;--ink:#F2EBDC;--red:#e0788a;--beige:#34405a;--ok:#6fd195;--bad:#ff8a93}}
+:root[data-theme="dark"]{--bg:#121826;--card:#1c2538;--ink:#F2EBDC;--red:#e0788a;--beige:#34405a;--ok:#6fd195;--bad:#ff8a93}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;padding-bottom:64px}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid #f5b921;outline-offset:2px}
+header{background:var(--ink);color:var(--bg);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);z-index:3}
+header a{color:inherit;text-decoration:none;font-weight:800;letter-spacing:2px;font-size:15px}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+.hero{text-align:center;padding:28px 8px}
+.hero h1{font-size:34px;margin:0 0 8px;line-height:1.15}
+.hero h1 span{color:var(--red)}
+.hero p{margin:6px 0;opacity:.85}
+.bar{height:10px;background:var(--beige);border-radius:9px;overflow:hidden;margin:16px auto;max-width:360px}
+.bar i{display:block;height:100%;background:var(--red)}
+.list{display:grid;gap:12px}
+.les{background:var(--card);border:2px solid var(--beige);border-radius:16px;padding:16px 18px;text-decoration:none;color:inherit;display:flex;gap:14px;align-items:center}
+.les:hover{border-color:var(--red)}
+.les .n{background:var(--red);color:#fff;font-weight:800;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;flex:none}
+.les.done .n{background:var(--ok)}
+.les b{display:block}.les small{opacity:.7}
+.les em{margin-left:auto;font-style:normal;font-weight:800;color:var(--ok)}
+h2{font-size:26px;margin:6px 0}
+.chip{display:inline-block;background:var(--red);color:#fff;border-radius:30px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:1px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;margin:14px 0}
+td{padding:11px 14px;border-bottom:1px dashed var(--beige)}
+td:first-child{font-weight:800;color:var(--red)}
+.tip{background:var(--ink);color:var(--bg);border-radius:14px;padding:14px 18px;margin:14px 0}
+.q{background:var(--card);border:2px solid var(--beige);border-radius:16px;padding:16px;margin:14px 0}
+.q p{margin:0 0 10px;font-weight:800}
+.o{display:block;width:100%;text-align:left;font:600 15px Montserrat,Arial,sans-serif;background:var(--bg);color:var(--ink);border:2px solid var(--beige);border-radius:12px;padding:10px 14px;margin:6px 0;cursor:pointer}
+.o.ok{border-color:var(--ok);color:var(--ok)}.o.ko{border-color:var(--bad);color:var(--bad)}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border:0;border-radius:12px;padding:11px 20px;font:800 15px Montserrat,Arial,sans-serif;cursor:pointer}
+.res{text-align:center;padding:16px;font-weight:800;font-size:18px}
+
+.boky{background:#07111f;color:#eef3fb;border-radius:24px;padding:22px 18px 26px;margin:18px 0;box-shadow:0 18px 40px rgba(7,17,31,.35)}
+.boky .kicker{color:#f5b921;font-weight:800;letter-spacing:2px;font-size:13px}
+.boky h2{font-size:32px;line-height:1.2;margin:8px 0;color:#fff}
+.boky p{color:#c7d3e6}
+.prices{display:grid;grid-template-columns:1fr 1fr;border:1px solid #33445e;border-radius:18px;overflow:hidden;margin:18px 0;background:#0d1a2e}
+.prices div{padding:16px}.prices div+div{border-left:1px solid #33445e}
+.prices small{color:#c7d3e6}.prices b{display:block;color:#f5b921;font-size:26px;margin-top:4px}
+.book{background:#0d1a2e;border:1px solid #33445e;border-radius:22px;padding:20px;margin:14px 0}
+.book:first-of-type{border-color:#f5b921}
+.book .top{display:flex;gap:16px;align-items:center}
+.lvl{width:76px;height:76px;border-radius:20px;display:grid;place-items:center;font-weight:800;font-size:22px;color:#07111f;flex:none}
+.book h3{margin:0;color:#fff;font-size:22px}.book .sub{color:#f5b921;font-weight:800;margin-top:4px}
+.book .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
+.book .price{color:#f5b921;font-weight:800;font-size:24px}
+.order{background:#ffc61a;color:#111;text-decoration:none;font-weight:800;border-radius:16px;padding:13px 22px;box-shadow:0 8px 22px rgba(255,198,26,.35)}
+.bnav{position:fixed;left:0;right:0;bottom:0;background:#0a1526;display:flex;z-index:5;border-top:1px solid #33445e}
+.bnav a{flex:1;text-align:center;color:#c7d3e6;text-decoration:none;font-weight:800;font-size:12px;letter-spacing:1px;padding:12px 4px}
+.bnav a.on{color:#ffc61a;background:#1a2436}
+body{padding-bottom:56px}
+.cta-boky{display:block;text-align:center;background:#07111f;color:#ffc61a;text-decoration:none;font-weight:800;border-radius:16px;padding:16px;margin:16px 0}
+footer{text-align:center;opacity:.75;font-size:14px;padding:24px 16px}
+main{max-width:1080px}.hero{background:var(--card);border:2px solid var(--beige);border-radius:26px;padding:30px 16px 24px;margin-bottom:16px}
+.pill{display:inline-block;background:var(--beige);border-radius:99px;padding:4px 14px;font-weight:800;font-size:13px}
+.ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px 0 4px}
+.btn.alt{background:var(--ink);color:var(--bg)}.btn.gold{background:#f5b921;color:#161616}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--beige)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.stat,.card{background:var(--card);border:2px solid var(--beige);border-radius:18px;padding:16px}
+.stat{text-align:center}.stat b{display:block;font-size:25px}.stat small,.card p,.sub{opacity:.75}
+section.blk{margin:30px 0}section.blk>h2{font-size:27px;margin:0 0 4px}.sub{margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.emoji{font-size:30px}.card h3{margin:6px 0}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.tools input,.tools select{flex:1;min-width:170px;padding:12px 14px;border:2px solid var(--beige);border-radius:14px;background:var(--card);color:var(--ink);font:inherit}
+.fbtn{border:2px solid var(--beige);background:var(--card);color:var(--ink);border-radius:99px;padding:9px 16px;font-weight:800}.fbtn.on{background:#1B2A4A;color:#FAF5EA}
+@media(min-width:760px){.list{grid-template-columns:1fr 1fr}.books{display:grid;grid-template-columns:1fr 1fr;gap:14px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}}
+.say{background:var(--beige);border:0;border-radius:50%;width:38px;height:38px;font-size:17px}
+.flash{max-width:540px;margin:auto;text-align:center}.fcard{background:linear-gradient(145deg,#1B2A4A,#27395f);color:#FAF5EA;border-radius:26px;padding:42px 22px;min-height:230px;display:grid;place-content:center;gap:8px;border:0;width:100%}
+.fcard .fr{font-size:34px;font-weight:900}.fcard .mg{font-size:21px;color:#f5b921;font-weight:800}
+.boky .fbtn{background:#0d1a2e;color:#c7d3e6;border-color:#33445e}.boky .fbtn.on{background:#ffc61a;color:#111}
+.order.ghost2{background:transparent;color:#ffc61a;border:2px solid #ffc61a}
+details{background:var(--card);border:2px solid var(--beige);border-radius:16px;padding:14px 18px;margin:10px 0}summary{font-weight:900;cursor:pointer}details p{opacity:.8}
+.empty{text-align:center;padding:32px 18px;background:var(--card);border:2px dashed var(--beige);border-radius:20px;opacity:.85}
+.bnav a span{display:block;font-size:18px}.bnav a{font-size:11px;padding:9px 2px}
+@media(max-width:680px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== V4 PREMIUM ===== */
+:root{--gold:#f5b921;--navy:#0a1526;--navy2:#12233f}
+body{background:radial-gradient(900px 420px at 85% -80px,rgba(245,185,33,.28),transparent 60%),radial-gradient(800px 400px at -10% 10%,rgba(123,30,43,.16),transparent 55%),var(--bg)}
+header{background:linear-gradient(90deg,#07111f,#12233f 60%,#3a1220);border-bottom:2px solid var(--gold);box-shadow:0 10px 30px rgba(7,17,31,.35)}
+main{animation:fadeUp .45s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.hero{background:linear-gradient(145deg,#07111f 0%,#12233f 55%,#4a1424 115%);color:#f4ecd9;border:1px solid rgba(245,185,33,.55);box-shadow:0 24px 50px rgba(7,17,31,.35);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40% -20% auto auto;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(245,185,33,.35),transparent 65%)}
+.hero>*{position:relative}.hero h1{color:#fff;font-size:40px}.hero h1 span{color:var(--gold)}
+.hero .pill{background:rgba(245,185,33,.16);color:#ffd76a;border:1px solid rgba(245,185,33,.5)}
+.hero .bar{background:rgba(255,255,255,.16)}.hero .bar i{background:linear-gradient(90deg,var(--gold),#ff8a3d)}
+.btn{transition:transform .15s,box-shadow .15s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn.gold{background:linear-gradient(180deg,#ffd76a,#f5b921)}
+.card,.stat,.les,.q,details{box-shadow:0 6px 18px rgba(27,42,74,.07);transition:transform .15s,border-color .15s,box-shadow .15s}
+a.card:hover,.les:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(27,42,74,.14)}
+.stat b{color:var(--red)}
+/* Boky gratuit */
+.gratuit{background:linear-gradient(150deg,#07111f,#12233f 55%,#4a1424);color:#eef3fb;border:1px solid rgba(245,185,33,.6);border-radius:26px;padding:24px 20px;margin:18px 0;box-shadow:0 24px 50px rgba(7,17,31,.35);overflow:hidden}
+.gratuit .kicker{color:var(--gold);font-weight:900;letter-spacing:2px;font-size:13px}
+.gratuit h2{color:#fff;font-size:30px;line-height:1.2}
+.gratuit p{color:#c7d3e6}
+.gwrap{display:grid;gap:20px;align-items:center}
+@media(min-width:760px){.gwrap{grid-template-columns:240px 1fr}}
+.cover3d{perspective:900px;text-align:center}
+.cover3d img{width:min(230px,70vw);border-radius:6px 14px 14px 6px;transform:rotateY(-14deg) rotateX(2deg);box-shadow:18px 22px 38px rgba(0,0,0,.5),-4px 0 0 #7B1E2B;transition:transform .35s}
+.cover3d:hover img{transform:rotateY(-4deg) scale(1.02)}
+.badge-free{display:inline-block;background:#1d6b3a;color:#fff;font-weight:900;border-radius:99px;padding:5px 14px;font-size:13px;letter-spacing:1px}
+.glist{list-style:none;padding:0;margin:12px 0}.glist li{padding:5px 0}.glist li:before{content:"✓ ";color:#6fd195;font-weight:900}
+.reader{text-align:center}
+.reader img{width:min(520px,100%);border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.45);background:#fff}
+.thumbs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.thumbs button{border:3px solid transparent;border-radius:10px;padding:0;background:none;overflow:hidden;line-height:0}
+.thumbs button.on{border-color:var(--gold)}
+.thumbs img{width:54px;height:auto;display:block}
+.pnav{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0}
+.pnav .btn{padding:10px 18px}
+.bnav a{transition:background .15s}.bnav a.on{box-shadow:inset 0 3px 0 var(--gold)}
+@media(max-width:680px){.hero h1{font-size:31px}.gratuit h2{font-size:25px}.bnav a{font-size:10px}}
+@media(prefers-reduced-motion:reduce){main{animation:none}.cover3d img{transition:none}}
+@media print{.bnav,header,.ctas{display:none}body{padding:0}}
+
+/* ===== V5 CARTES · ANIMATIONS · UI/UX ===== */
+:root{--radius:20px;--shadow:0 10px 30px rgba(27,42,74,.10);--shadow-lg:0 22px 48px rgba(27,42,74,.18);--ease:cubic-bezier(.22,1,.36,1)}
+html{scroll-behavior:smooth}
+body{-webkit-tap-highlight-color:transparent;text-rendering:optimizeLegibility}
+main{padding-top:22px}
+/* Reveal on scroll (stagger via --d) */
+.rv{opacity:0;transform:translateY(18px) scale(.985);transition:opacity .55s var(--ease),transform .55s var(--ease);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+/* All cards premium */
+.card,.stat,.les,.q,details,.book,.prices,.hero,.gratuit,.boky{border-radius:var(--radius);will-change:transform}
+.card,.stat,.les,.q,details{position:relative;overflow:hidden;box-shadow:var(--shadow);transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
+.card:before,.stat:before,.les:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(245,185,33,.14) 48%,transparent 62%);transform:translateX(-120%);transition:transform .7s var(--ease);pointer-events:none}
+.card:hover:before,.stat:hover:before,.les:hover:before{transform:translateX(120%)}
+.card:hover,.stat:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(245,185,33,.75)}
+a.card:active,.les:active,.btn:active,.order:active,.fbtn:active{transform:scale(.97)}
+.card .emoji{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,rgba(245,185,33,.28),rgba(123,30,43,.12));font-size:28px;transition:transform .3s var(--ease)}
+.card:hover .emoji{transform:rotate(-6deg) scale(1.12)}
+.stat b{font-size:29px;letter-spacing:-.5px}
+.les{gap:16px}.les:hover{transform:translateX(4px) translateY(-2px)}
+.les .n{box-shadow:0 8px 18px rgba(123,30,43,.35);transition:transform .3s var(--ease)}
+.les:hover .n{transform:scale(1.1) rotate(-5deg)}
+.les:after{content:"›";margin-left:auto;font-size:26px;font-weight:900;opacity:.35;transition:transform .25s,opacity .25s}
+.les:hover:after{transform:translateX(4px);opacity:.9}
+.les em{margin-left:0}
+/* Buttons + ripple */
+.btn,.order,.fbtn,.o{position:relative;overflow:hidden;transition:transform .18s var(--ease),box-shadow .18s,background .18s,border-color .18s}
+.btn:hover,.order:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.24)}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:rip .55s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(2.6);opacity:0}}
+/* Hero float + progress shimmer */
+.hero{border-radius:28px;padding:38px 18px 28px}
+.hero h1{letter-spacing:-.5px}
+.hero .pill{animation:floaty 3.2s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.bar{height:12px;box-shadow:inset 0 2px 5px rgba(0,0,0,.25)}
+.bar i{border-radius:99px;position:relative;overflow:hidden;transition:width .9s var(--ease)}
+.bar i:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 1.8s infinite}
+@keyframes shine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+/* Inputs UX */
+.tools input,.tools select{transition:border-color .2s,box-shadow .2s,transform .2s}
+.tools input:focus,.tools select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(245,185,33,.22)}
+/* Quiz feedback */
+.o:hover{transform:translateX(3px);border-color:var(--gold)}
+.o.ok{background:rgba(29,107,58,.12);animation:pop .35s var(--ease)}
+.o.ko{background:rgba(163,38,47,.10);animation:shake .35s}
+@keyframes pop{40%{transform:scale(1.025)}}
+@keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.res{animation:pop .45s var(--ease)}
+/* Table + tip */
+table{box-shadow:var(--shadow);border-radius:18px}
+tr{transition:background .15s}tr:hover td{background:rgba(245,185,33,.08)}
+.tip{border-radius:18px;box-shadow:var(--shadow)}
+.say{transition:transform .2s var(--ease),background .2s}.say:hover{transform:scale(1.15);background:var(--gold)}
+/* Flashcard flip feel */
+.fcard{box-shadow:0 24px 50px rgba(27,42,74,.30);transition:transform .45s var(--ease),box-shadow .3s;transform-style:preserve-3d}
+.fcard:hover{transform:translateY(-4px) rotateX(2deg)}
+.fcard.flip{animation:flip .45s var(--ease)}
+@keyframes flip{0%{transform:rotateY(0)}50%{transform:rotateY(88deg) scale(.98)}100%{transform:rotateY(0)}}
+/* Books */
+.book{transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
+.book:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(0,0,0,.42);border-color:rgba(245,185,33,.7)}
+.book .lvl{box-shadow:0 12px 24px rgba(0,0,0,.35);transition:transform .3s var(--ease)}
+.book:hover .lvl{transform:rotate(-5deg) scale(1.06)}
+.book.hot{background:linear-gradient(150deg,#16294a,#2a1830);border-color:var(--gold)}
+/* Reader page turn */
+.reader img{transition:opacity .25s,transform .35s var(--ease)}
+.reader img.turn{opacity:.25;transform:translateX(14px) rotateY(4deg)}
+.thumbs button{transition:transform .2s var(--ease),border-color .2s}
+.thumbs button:hover{transform:translateY(-3px)}
+/* Bottom nav UX */
+.bnav{backdrop-filter:none;box-shadow:0 -10px 30px rgba(7,17,31,.35);padding-bottom:env(safe-area-inset-bottom)}
+.bnav a{border-radius:14px;margin:5px 3px;transition:transform .2s var(--ease),background .2s,color .2s}
+.bnav a span{transition:transform .25s var(--ease)}
+.bnav a:hover span,.bnav a.on span{transform:translateY(-2px) scale(1.15)}
+.bnav a:active{transform:scale(.94)}
+/* Toast */
+#toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,16px);background:#07111f;color:#ffd76a;border:1px solid rgba(245,185,33,.6);padding:11px 18px;border-radius:99px;font-weight:800;box-shadow:0 16px 36px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:.3s var(--ease);z-index:9;max-width:92vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* Skeleton shimmer utility */
+.skel{background:linear-gradient(90deg,var(--beige) 25%,rgba(255,255,255,.55) 50%,var(--beige) 75%);background-size:200% 100%;animation:sk 1.2s infinite;border-radius:14px}
+@keyframes sk{to{background-position:-200% 0}}
+@media(max-width:680px){main{padding:16px 12px 56px}.card,.stat{padding:14px}.les{padding:14px}.book .foot{flex-wrap:wrap}.order{padding:12px 16px}.hero{padding:30px 14px 22px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header><a href="#">📖 FRANÇAIS POUR TOUS</a><span><span id="pg"></span> <button id="theme" aria-label="Changer le thème clair / sombre" style="background:rgba(255,255,255,.15);color:inherit;border:0;border-radius:10px;width:38px;height:38px">🌙</button></span></header>
+<main id="app"></main>
+<nav class="bnav" aria-label="Navigation">
+<a href="#" data-nav="home"><span>✏️</span>LESONA</a>
+<a href="#flashcards" data-nav="flash"><span>🃏</span>CARTES</a>
+<a href="#quiz" data-nav="quiz"><span>🎯</span>QUIZ</a>
+<a href="#gratuit" data-nav="gratuit"><span>🎁</span>GRATUIT</a>
+<a href="#boky" data-nav="boky"><span>🛒</span>BOKY</a>
+<a href="https://wa.me/261337944003" target="_blank" rel="noopener"><span>💬</span>WHATSAPP</a>
+</nav><footer>📖 Français pour tous · Mianara frantsay, tsikelikely<br>📲 WhatsApp : 033 79 440 03 · ✉️ francaispourtousmg@gmail.com</footer>
+<script>
+const L=[
+{t:"Les salutations",l:"A1",i:"Ireo teny fisaorana sy fiarahabana andavanandro.",r:[["Bonjour","Salama (maraina/atoandro)"],["Bonsoir","Salama (hariva)"],["Au revoir","Veloma"],["Merci","Misaotra"],["S’il vous plaît","Azafady"],["Comment ça va ?","Manao ahoana ianao?"]],tip:"Tsy maintsy ampiasaina ny « vous » rehefa miresaka amin’olona lehibe na tsy fantatra.",q:[["Hoy ianao amin’ny hariva:",["Bonjour","Bonsoir","Merci"],1],["« Merci » dia:",["Veloma","Azafady","Misaotra"],2],["Rehefa miala ianao:",["Au revoir","Bonsoir","S’il vous plaît"],0]]},
+{t:"Le verbe ÊTRE",l:"A1",i:"Ny verbe ÊTRE dia midika hoe « ho », ampiasaina hilazana ny maha-iza na ny toetra.",r:[["je suis","izaho dia"],["tu es","ianao dia"],["il / elle est","izy dia"],["nous sommes","isika / izahay dia"],["vous êtes","ianareo dia"],["ils / elles sont","izy ireo dia"]],tip:"Ohatra: Je suis malgache. Elle est contente.",q:[["Je ___ malgache.",["suis","es","est"],0],["Tu ___ étudiant.",["sommes","es","sont"],1],["Nous ___ à Antananarivo.",["êtes","sont","sommes"],2]]},
+{t:"Le verbe AVOIR",l:"A1",i:"Ny verbe AVOIR dia midika hoe « manana ». Ampiasaina koa amin’ny taona sy ny hanoanana.",r:[["j’ai","manana aho"],["tu as","manana ianao"],["il / elle a","manana izy"],["nous avons","manana isika"],["vous avez","manana ianareo"],["ils / elles ont","manana izy ireo"]],tip:"Ao amin’ny frantsay: J’ai 20 ans (tsy « je suis 20 ans »). J’ai faim = noana aho.",q:[["J’___ 20 ans.",["ai","suis","as"],0],["Ils ___ faim.",["a","ont","avez"],1],["Vous ___ un livre.",["avez","avons","ont"],0]]},
+{t:"Les articles",l:"A1",i:"Ny article dia teny kely miaraka amin’ny anarana: le, la, les, un, une, des.",r:[["le livre","ilay boky (lahy)"],["la maison","ilay trano (vavy)"],["les enfants","ireo ankizy"],["un livre","boky iray"],["une maison","trano iray"],["des enfants","ankizy maromaro"]],tip:"« le/la/les » = voafaritra. « un/une/des » = tsy voafaritra. Ny anarana frantsay rehetra dia lahy na vavy.",q:[["___ maison",["le","la","les"],1],["___ livre (boky iray)",["une","un","la"],1],["___ enfants (ireo)",["les","des","un"],0]]},
+{t:"La famille",l:"A1",i:"Ny anaran’ny mpianakavy amin’ny frantsay.",r:[["la mère","reny"],["le père","ray"],["le frère","rahalahy lahy"],["la sœur","rahavavy"],["l’enfant","zaza"],["les parents","ray aman-dreny"]],tip:"Ny « mon, ma, mes » = ahy: ma mère, mon père, mes parents.",q:[["« la sœur » dia:",["rahavavy","reny","zaza"],0],["Ray = ?",["la mère","le père","l’enfant"],1],["___ mère (ahy)",["mon","ma","mes"],1]]},
+{t:"Au marché",l:"A1",i:"Teny sy fehezanteny hividianana zavatra.",r:[["le riz","vary"],["le poisson","trondro"],["la viande","hena"],["le légume","legioma"],["le fruit","voankazo"],["Combien ça coûte ?","Ohatrinona ity?"]],tip:"Hanontany vidiny: « Combien ça coûte ? ». Hividy: « Je voudrais du riz, s’il vous plaît. »",q:[["« le poisson » dia:",["hena","trondro","vary"],1],["Hanontany vidiny:",["Combien ça coûte ?","Comment ça va ?","Au revoir"],0],["Je voudrais ___ riz.",["du","la","un"],0]]},
+{t:"Les sentiments",l:"A1",i:"Ahoana no ilazana ny fihetseham-ponao amin'ny teny frantsay.",r:[["Je suis content","Faly aho"],["Je suis triste","Malahelo aho"],["Je t'aime","Tiako ianao"],["Tu me manques","Manina anao aho"],["Je suis en paix","Milamina ny saiko"],["Je suis fier de toi","Mirehareha aminao aho"]],tip:"« content » ho an'ny lahy, « contente » ho an'ny vavy. Ohatra: Elle est contente.",q:[["« Malahelo aho » dia:",["Je suis content","Je suis triste","Je t'aime"],1],["Tu me manques =",["Manina anao aho","Tiako ianao","Faly aho"],0],["Elle est ___ (faly).",["content","contente","contents"],1]]},
+{t:"Les nombres et l'heure",l:"A1",i:"Isa sy ora, ilaina isan'andro.",r:[["un, deux, trois","iray, roa, telo"],["dix, vingt, cent","folo, roapolo, zato"],["Quelle heure est-il ?","Amin'ny firy izao?"],["Il est huit heures","Amin'ny valo izao"],["aujourd'hui","androany"],["demain","rahampitso"]],tip:"« Il est midi » = mitataovovonana. « Il est minuit » = misasakalina.",q:[["« vingt » dia:",["folo","roapolo","zato"],1],["Amin'ny firy izao?",["Quelle heure est-il ?","Combien ça coûte ?","Comment ça va ?"],0],["« demain » dia:",["androany","omaly","rahampitso"],2]]},
+{t:"Poser des questions",l:"A1",i:"Fanontaniana fototra hifampiresahana.",r:[["Comment tu t'appelles ?","Iza no anaranao?"],["Où habites-tu ?","Aiza ianao no mipetraka?"],["Que fais-tu ?","Inona no ataonao?"],["Pourquoi ?","Nahoana?"],["Quand ?","Rahoviana?"],["Qui est-ce ?","Iza izany?"]],tip:"Valiny: Je m'appelle… / J'habite à… / Je suis étudiant(e).",q:[["« Aiza ianao no mipetraka? » dia:",["Où habites-tu ?","Qui est-ce ?","Quand ?"],0],["« Pourquoi ? » dia:",["Rahoviana?","Nahoana?","Iza?"],1],["Je ___ à Antananarivo.",["habite","habites","habitons"],0]]},
+{t:"Le passé composé",l:"A2",i:"Ampiasaina hilazana zavatra efa nitranga. Fitambaran’ny auxiliaire (avoir na être) + participe passé.",r:[["j’ai mangé","nihinana aho"],["tu as fini","nahavita ianao"],["il a parlé","niteny izy"],["je suis allé(e)","nandeha aho"],["nous sommes parti(e)s","lasa izahay"],["elle est arrivée","tonga izy"]],tip:"Mampiasa « être » ny verbe fihetsiketsehana toa an’i aller, partir, arriver. Ny ambiny dia « avoir ».",q:[["Hier, nous ___ au cinéma.",["avons allé","sommes allés","allons"],1],["J’ai ___ du riz.",["mangé","manger","mange"],0],["Elle ___ fini.",["est","a","ont"],1]]},
+{t:"Le pluriel",l:"A2",i:"Ny ankamaroan’ny anarana dia mahazo « s » amin’ny pluriel. Misy tsy fitsipika.",r:[["un livre → des livres","+ s"],["un cheval → des chevaux","al → aux"],["un journal → des journaux","al → aux"],["un bijou → des bijoux","ou → oux (manokana)"],["un jeu → des jeux","eu → eux"],["un enfant → des enfants","+ s"]],tip:"Tsy re ny « s » amin’ny fiteny: ny article no manasongadina azy (le/les).",q:[["Pluriel an’ny « cheval »:",["chevals","chevaux","cheveaux"],1],["Pluriel an’ny « livre »:",["livres","livrex","livre"],0],["Pluriel an’ny « jeu »:",["jeus","jeux","jeu"],1]]},
+{t:"Les erreurs fréquentes",l:"A2",i:"Fahadisoana mahazatra ataon’ny mpianatra malagasy. Hadino ireo!",r:[["✘ Je suis fini → ✔ J’ai fini","avoir no ampiasaina"],["✘ à le marché → ✔ au marché","à + le = au"],["✘ Je suis 20 ans → ✔ J’ai 20 ans","taona = avoir"],["✘ Beaucoup des gens → ✔ Beaucoup de gens","beaucoup de"],["✘ Je veux que tu viens → ✔ que tu viennes","subjonctif"],["✘ Je vais à l’école hier → ✔ Je suis allé","passé composé"]],tip:"Soraty ao anaty kahie ny fahadisoana nataonao, ary avereno isan’andro.",q:[["Safidio ny marina:",["Je suis fini","J’ai fini","Je ai fini"],1],["Safidio ny marina:",["Beaucoup des gens","Beaucoup de gens","Beaucoup du gens"],1],["Safidio ny marina:",["Je vais à le marché","Je vais au marché","Je vais aux marché"],1]]},
+{t:"La négation",l:"A2",i:"« ne … pas » no ilazana ny fandavana amin'ny frantsay.",r:[["Je ne sais pas","Tsy haiko"],["Je ne comprends pas","Tsy azoko"],["Il ne vient pas","Tsy tonga izy"],["Nous ne parlons pas","Tsy miteny izahay"],["Ce n'est pas grave","Tsy maninona"],["Je n'ai pas d'argent","Tsy manana vola aho"]],tip:"Ny « ne » sy « pas » dia manodidina ny verbe: Je ne parle pas.",q:[["Safidio ny marina:",["Je sais pas ne","Je ne sais pas","Je pas sais"],1],["« Tsy azoko » dia:",["Je comprends pas","Je ne comprends pas","Je suis pas"],1],["Il ___ vient pas.",["ne","pas","n'"],0]]},
+{t:"Le futur proche",l:"A2",i:"« aller + infinitif » hilazana izay hatao tsy ho ela.",r:[["Je vais partir","Hiala aho"],["Tu vas réussir","Hahomby ianao"],["Il va pleuvoir","Hirotsaka ny orana"],["Nous allons étudier","Hianatra izahay"],["Vous allez voir","Hahita ianareo"],["Ils vont arriver","Ho tonga izy ireo"]],tip:"Demain, je vais à l'école = rahampitso aho handeha any an-tsekoly.",q:[["Demain, je ___ à l'école.",["vais","va","allons"],0],["Nous ___ étudier.",["va","allons","vont"],1],["Il va ___ (orana).",["pleuvoir","pleut","pluie"],0]]},
+{t:"Au travail et à l'école",l:"A2",i:"Teny ampiasaina any am-piasana sy any an-tsekoly.",r:[["le professeur","mpampianatra"],["l'élève","mpianatra"],["le bureau","birao"],["le devoir","enti-mody"],["la réunion","fivoriana"],["Je cherche du travail","Mitady asa aho"]],tip:"« Je voudrais un rendez-vous » = te hihaona aho (maka fotoana).",q:[["« le devoir » dia:",["fivoriana","enti-mody","birao"],1],["Mitady asa aho:",["Je cherche du travail","Je suis au travail","Je vais travailler hier"],0],["« la réunion » dia:",["mpianatra","fivoriana","mpampianatra"],1]]}
+];
+const $=s=>document.querySelector(s),app=$('#app');
+let P={},LAST=0;
+try{P=JSON.parse(localStorage.getItem('fpt')||'{}');LAST=+localStorage.getItem('fpt-last')||0}catch(e){}
+const save=()=>{try{localStorage.setItem('fpt',JSON.stringify(P))}catch(e){}};
+const wa=t=>"https://wa.me/261337944003?text="+encodeURIComponent(t);
+function say(t){try{const u=new SpeechSynthesisUtterance(t.replace(/[✘✔→]/g,' '));u.lang='fr-FR';u.rate=.88;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+const MOTS=[["la réussite","ny fahombiazana"],["le courage","ny herim-po"],["apprendre","mianatra"],["chaque jour","isan'andro"],["petit à petit","tsikelikely"],["la confiance","ny fahatokisana"],["le progrès","ny fandrosoana"]];
+const PROG=[["📚","Alatsinainy","Vocabulaire illustré"],["❌✅","Talata","Erreur fréquente"],["🎯","Alarobia","Quiz français"],["📐","Alakamisy","Grammaire facile"],["💬","Zoma","Expression française"],["✏️","Sabotsy","Caricature pédagogique"],["🌟","Alahady","Motivation + boky"]];
+function home(){
+ const d=Object.keys(P).filter(k=>/^\d+$/.test(k)).length;
+ $('#pg').textContent=d+'/'+L.length+' ✓';
+ const mot=MOTS[Math.floor(Date.now()/864e5)%MOTS.length];
+ const next=Math.min(LAST,L.length-1);
+ app.innerHTML=`
+ <div class="hero"><span class="pill">🇲🇬 École de français en ligne ho an'ny Malagasy</span>
+ <h1>Apprenez le <span>français</span> facilement</h1>
+ <p>Lesona fohy sy mazava, fanazavana amin'ny teny malagasy, feo frantsay, quiz ary boky A1–C2.</p>
+ <div class="bar" role="progressbar" aria-valuenow="${Math.round(d/L.length*100)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${d/L.length*100}%"></i></div>
+ <p><b>${d}</b> / ${L.length} leçons réussies</p>
+ <div class="ctas"><a class="btn" href="#l${next+1}">▶ ${d?'Tohizo':'Atombohy'} : ${L[next].t}</a>
+ <a class="btn gold" href="#gratuit">🎁 Boky gratuit — pejy 5</a>
+ <a class="btn alt" href="#boky">🛒 Boky A1–C2</a>
+ <button class="btn ghost" id="share">↗ Zarao amin'ny namana</button></div></div>
+ <div class="stats">
+ <div class="stat"><b>${L.length}</b><small>Lesona maimaim-poana</small></div>
+ <div class="stat"><b>${L.reduce((a,x)=>a+x.q.length,0)}</b><small>Fanontaniana quiz</small></div>
+ <div class="stat"><b>A1–C2</b><small>Boky 6 niveau</small></div>
+ <div class="stat"><b>5 000 Ar</b><small>PDF isaky ny niveau</small></div></div>
+
+ <section class="gratuit"><div class="gwrap">
+ <div class="cover3d"><img src="pages/pejy-1.jpg" alt="Couverture du livre gratuit Conjugaison française expliquée en malagasy" loading="lazy"></div>
+ <div><span class="badge-free">🎁 MAIMAIM-POANA · GRATUIT</span>
+ <h2>Boky gratuit : pejy 5 voalohany</h2>
+ <p><b>« Conjugaison française expliquée en malagasy »</b> — vakio eto avy hatrany ny pejy 5 voalohany, na alao ny PDF. Tsy mila mandoa, tsy mila misoratra anarana.</p>
+ <ul class="glist"><li>Fanazavana amin'ny teny malagasy</li><li>Sary sy dialogues mora tadidy</li><li>Exercices miaraka amin'ny corrigés</li></ul>
+ <div class="ctas" style="justify-content:flex-start"><a class="btn gold" href="#gratuit">📖 Vakio izao</a>
+ <a class="btn alt" href="Boky-Gratuit-Pejy-5-Conjugaison.pdf" download>⬇ Alao ny PDF (658 Ko)</a></div></div>
+ </div></section>
+ <section class="blk"><h2>🌞 Teny androany · Mot du jour</h2>
+ <div class="card" style="text-align:center"><div style="font-size:30px;font-weight:900">${mot[0]}</div><p>${mot[1]}</p>
+ <button class="btn alt" id="mot-say">🔊 Henoy ny feony</button></div></section>
+ <section class="blk"><h2>✏️ Lesona · Leçons</h2><p class="sub">Tableau français–malagasy, conseil, feo ary quiz isaky ny lesona.</p>
+ <div class="tools"><input id="q-les" type="search" placeholder="🔎 Mitady lesona… (ohatra : être, marché, futur)" aria-label="Rechercher une leçon">
+ <select id="f-lvl" aria-label="Filtrer par niveau"><option value="">Niveau rehetra</option><option>A1</option><option>A2</option></select></div>
+ <div class="list" id="les-list"></div>
+ <p style="text-align:center"><button class="btn ghost" id="reset">↺ Avereno aotra ny progression</button></p></section>
+ <section class="blk"><h2>🚀 Fitaovana hafa</h2><div class="grid">
+ <a class="card" href="#flashcards" style="text-decoration:none"><div class="emoji">🃏</div><h3>Flashcards</h3><p>Teny frantsay ↔ malagasy, averina mandra-pahatadidy.</p></a>
+ <a class="card" href="#quiz" style="text-decoration:none"><div class="emoji">🎯</div><h3>Test de niveau</h3><p>Fanontaniana 10 ahafantarana ny niveau-nao.</p></a>
+ <a class="card" href="#programme" style="text-decoration:none"><div class="emoji">🗓️</div><h3>Programme 7 andro</h3><p>Lesona iray isan'andro ao amin'ny pejy Facebook.</p></a>
+ <a class="card" href="#faq" style="text-decoration:none"><div class="emoji">❓</div><h3>Fanontaniana mahazatra</h3><p>Vidiny, fandoavana, fandraisana boky…</p></a>
+ </div></section>
+ <a class="cta-boky" href="#boky">🛒 BIBLIOTHÈQUE FPT — Grammaire · Vocabulaire · Conjugaison 10 000 Ar</a>`;
+ const draw=()=>{
+  const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const q=norm($('#q-les').value),lv=$('#f-lvl').value;
+  const rows=L.map((x,i)=>[x,i]).filter(([x])=>(!lv||x.l==lv)&&(!q||norm(x.t+' '+x.i).includes(q)));
+  $('#les-list').innerHTML=rows.length?rows.map(([x,i])=>`<a class="les ${P[i]!=null?'done':''}" href="#l${i+1}"><span class="n">${P[i]!=null?'✓':i+1}</span><span><b>${x.t}</b><small>Niveau ${x.l} · quiz ${x.q.length} fanontaniana</small></span>${P[i]!=null?`<em>${P[i]}/${x.q.length}</em>`:''}</a>`).join('')
+  :`<div class="empty">🔎 Tsy misy lesona mifanaraka.<br><button class="btn ghost" onclick="document.querySelector('#q-les').value='';document.querySelector('#f-lvl').value='';document.querySelector('#q-les').dispatchEvent(new Event('input'))">Fafao ny recherche</button></div>`};
+ $('#q-les').oninput=draw;$('#f-lvl').onchange=draw;draw();
+ $('#mot-say').onclick=()=>say(mot[0]);
+ const sh=$('#share');if(sh)sh.onclick=async()=>{const data={title:'Français pour tous',text:'Mianara frantsay amin\'ny teny malagasy : lesona, quiz ary boky A1–C2. WhatsApp 033 79 440 03',url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(data.text+' '+data.url);sh.textContent='✓ Voakopia ny lien'}}catch(e){}};
+ $('#reset').onclick=()=>{if(confirm('Averina aotra ve ny progression?')){P={};save();home()}};
+ scrollTo(0,0)}
+function lesson(i){
+ const x=L[i];let sc=0,an=0;LAST=i;try{localStorage.setItem('fpt-last',i)}catch(e){}
+ app.innerHTML=`<span class="chip">NIVEAU ${x.l} · LEÇON ${i+1}/${L.length}</span><h2>${x.t}</h2><p>${x.i}</p><p class="sub">Tsindrio 🔊 hihainoana ny feo frantsay.</p><table>${x.r.map((r,ri)=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><button class="say" data-say="${ri}" aria-label="Écouter : ${r[0]}">🔊</button></td></tr>`).join('')}</table><div class="tip">💡 ${x.tip}</div><h2>Quiz</h2><div id="qs"></div><div id="res"></div><p class="ctas" style="justify-content:flex-start"><a class="btn ghost" href="#">← Lesona rehetra</a>${i+1<L.length?`<a class="btn" href="#l${i+2}">Lesona manaraka : ${L[i+1].t} →</a>`:`<a class="btn gold" href="#boky">🛒 Hijery boky</a>`}</p>`;
+ document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>say(x.r[+b.dataset.say][0]));
+ $('#qs').innerHTML=x.q.map((q,qi)=>`<div class="q"><p>${qi+1}. ${q[0]}</p>${q[1].map((o,oi)=>`<button class="o" data-q="${qi}" data-o="${oi}">${o}</button>`).join('')}</div>`).join('');
+ document.querySelectorAll('.o').forEach(b=>b.onclick=()=>{
+  const qi=+b.dataset.q,oi=+b.dataset.o,box=b.parentNode;
+  if(box.dataset.d)return;box.dataset.d=1;an++;
+  const c=x.q[qi][2];
+  if(oi==c){sc++;b.classList.add('ok')}else{b.classList.add('ko');box.querySelectorAll('.o')[c].classList.add('ok')}
+  if(an==x.q.length){
+   const w=sc==x.q.length;
+   if(P[i]==null||sc>P[i]){P[i]=sc;save()}
+   $('#res').innerHTML=`<div class="res">${w?'🎉 Bravo ! ':'💪 Tohizo ! '}${sc}/${x.q.length}</div>`+(w?`<p style="text-align:center"><a class="btn gold" href="${wa('BOKY — Salama, nahavita lesona aho, te hahazo ny pejy 5 maimaim-poana.')}" target="_blank" rel="noopener">🎁 Pejy 5 maimaim-poana</a></p>`:'');
+  }});
+ scrollTo(0,0)}
+
+const FLASH=[["Bonjour","Salama"],["Merci beaucoup","Misaotra betsaka"],["la maison","ny trano"],["le livre","ny boky"],["l'école","ny sekoly"],["le travail","ny asa"],["le voyage","ny dia"],["la santé","ny fahasalamana"],["Je suis content","Faly aho"],["Tu me manques","Manina anao aho"],["petit à petit","tsikelikely"],["Je vais réussir","Hahomby aho"]];
+function flashcards(){
+ let i=0,show=false;const knownSet=new Set();
+ const draw=()=>{app.innerHTML=`<section class="blk flash"><h2>🃏 Flashcards</h2><p class="sub">Carte ${i+1}/${FLASH.length} · Fantatra : ${knownSet.size} · Tsindrio ny carte hijerena ny dikany.</p>
+ <button class="fcard" id="fc"><span class="fr">${FLASH[i][0]}</span>${show?`<span class="mg">${FLASH[i][1]}</span>`:'<small>👆 Tsindrio hijery ny dikany malagasy</small>'}</button>
+ <div class="ctas"><button class="btn alt" id="fc-say">🔊 Henoy</button>
+ <button class="btn ghost" id="fc-no">↺ Mbola averina</button>
+ <button class="btn" id="fc-yes">✓ Fantatro</button></div>
+ <p><a class="btn ghost" href="#">← Lesona</a></p></section>`;
+ $('#fc').onclick=()=>{show=!show;draw()};
+ $('#fc-say').onclick=()=>say(FLASH[i][0]);
+ const next=k=>{if(k)knownSet.add(i);else knownSet.delete(i);i=(i+1)%FLASH.length;show=false;draw()};
+ $('#fc-no').onclick=()=>next(false);$('#fc-yes').onclick=()=>next(true)};
+ draw();scrollTo(0,0)}
+function quizGeneral(){
+ const all=L.flatMap((x,li)=>x.q.map(q=>({q,li})));
+ const picks=all.filter((_,i)=>i%4==0).slice(0,10);
+ let sc=0,an=0;
+ app.innerHTML=`<section class="blk"><h2>🎯 Test de niveau</h2><p class="sub">Fanontaniana 10 avy amin'ny lesona rehetra. Valio dia ho fantatrao ny niveau mety aminao.</p><div id="qs"></div><div id="res"></div></section>`;
+ $('#qs').innerHTML=picks.map((p,qi)=>`<div class="q"><p>${qi+1}. ${p.q[0]}</p>${p.q[1].map((o,oi)=>`<button class="o" data-q="${qi}" data-o="${oi}">${o}</button>`).join('')}</div>`).join('');
+ document.querySelectorAll('.o').forEach(b=>b.onclick=()=>{
+  const qi=+b.dataset.q,oi=+b.dataset.o,box=b.parentNode;
+  if(box.dataset.d)return;box.dataset.d=1;an++;
+  const c=picks[qi].q[2];
+  if(oi==c){sc++;b.classList.add('ok')}else{b.classList.add('ko');box.querySelectorAll('.o')[c].classList.add('ok')}
+  if(an==picks.length){
+   const niv=sc<=4?'A1 — Débutant':sc<=7?'A2 — Élémentaire':'B1 — Intermédiaire';
+   $('#res').innerHTML=`<div class="res">🎯 ${sc}/${picks.length}<br>Niveau-nao : ${niv}</div>
+   <p style="text-align:center"><a class="btn gold" href="#boky">🛒 Boky ${niv.split(' ')[0]} — 5 000 Ar</a>
+   <a class="btn" href="${wa('Salama, nahazo '+sc+'/10 tamin\'ny test de niveau aho ('+niv+'). Te hividy boky aho.')}" target="_blank" rel="noopener">💬 WhatsApp</a></p>`;
+   $('#res').scrollIntoView({behavior:'smooth'})}});
+ scrollTo(0,0)}
+function programme(){
+ app.innerHTML=`<section class="blk"><h2>🗓️ Programme 7 andro</h2><p class="sub">Lesona iray isan'andro ao amin'ny pejy Facebook Français pour tous. Soraty <b>BOKY</b> ao amin'ny commentaire hahazoana pejy 5 maimaim-poana.</p>
+ <div class="grid">${PROG.map(p=>`<div class="card"><div class="emoji">${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('')}</div>
+ <p class="ctas"><a class="btn gold" href="${wa('BOKY — Salama, te hahazo ny pejy 5 maimaim-poana aho.')}" target="_blank" rel="noopener">🎁 Pejy 5 maimaim-poana</a>
+ <a class="btn alt" href="#boky">🛒 Hijery ny boky rehetra</a></p></section>`;
+ scrollTo(0,0)}
+function faq(){
+ const F=[
+ ["Ahoana no hividianana boky?","Tsindrio « Commander » eo amin'ny boky tianao: hisokatra ny WhatsApp (033 79 440 03) miaraka amin'ny hafatra efa voasoratra. Alefaso fotsiny dia hovalianay ianao."],
+ ["Ohatrinona ny boky?","PDF Grammaire na Vocabulaire : 5 000 Ar isaky ny niveau A1–C2. Livre imprimé : 20 000 Ar. Boky Conjugaison feno (80 pejy) : 10 000 Ar."],
+ ["Inona ilay pejy 5 maimaim-poana?","Soraty BOKY ao amin'ny commentaire ao amin'ny pejy Facebook, na tsindrio ny bokotra 🎁 eto, dia alefanay aminao ny pejy 5 voalohany amin'ny boky conjugaison, maimaim-poana."],
+ ["Ahoana ny fandoavana?","Amin'ny mobile money (MVola, Orange Money, Airtel Money). Ny numéro fandoavana dia omena anao ao amin'ny WhatsApp rehefa manafatra ianao."],
+ ["Ahoana no ahazoako ny boky?","Ny PDF dia alefa aminao ao amin'ny WhatsApp na email rehefa voamarina ny fandoavana. Ny livre imprimé kosa dia ifanarahana ao amin'ny WhatsApp ny fanaterana."],
+ ["Ho an'iza ity site ity?","Ho an'ny Malagasy rehetra te hahay teny frantsay: mpianatra, mpiasa, ary izay manomana fanadinana na asa. Ny fanazavana dia amin'ny teny malagasy."]];
+ app.innerHTML=`<section class="blk"><h2>❓ Fanontaniana mahazatra · FAQ</h2><p class="sub">Tsy hitanao ny valiny? Manorata WhatsApp : 033 79 440 03.</p>
+ ${F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('')}
+ <p class="ctas"><a class="btn" href="${wa('Salama, manana fanontaniana momba ny boky Français pour tous aho.')}" target="_blank" rel="noopener">💬 Manontany amin'ny WhatsApp</a></p></section>`;
+ scrollTo(0,0)}
+const BOOKS=[
+["A1","Débutant","#38bdf8","Niveau débutant : alphabet, prononciation, salutations, articles, genre, nombres, présent et dialogues essentiels. Explications progressives avec aide malgache et exercices guidés."],
+["A2","Élémentaire","#34d399","Niveau élémentaire : famille, logement, déplacements, habitudes, passé composé, futur proche et expressions utiles du quotidien. Exercices de compréhension et de production."],
+["B1","Intermédiaire","#ffc61a","Niveau intermédiaire : raconter au passé, exprimer son opinion, utiliser les connecteurs, comparer les temps et communiquer avec précision dans les études et le travail."],
+["B2","Intermédiaire avancé","#fb923c","Niveau B2 : argumenter, nuancer, comprendre des textes variés et s'exprimer avec aisance dans les situations courantes et professionnelles."],
+["C1","Avancé","#f472b6","Niveau C1 : précision, registres de langue, textes complexes et expression structurée pour les études supérieures et le travail."],
+["C2","Maîtrise","#a78bfa","Niveau C2 : maîtrise fine de la langue, nuances, style et compréhension de tous types de textes."]];
+const VOCAB=["Vocabulaire A1 : salutations, famille, nombres, couleurs, école et objets du quotidien, avec traduction malgache et exemples simples.","Vocabulaire A2 : logement, marché, transports, santé, météo et loisirs, avec phrases utiles pour la vie quotidienne.","Vocabulaire B1 : travail, voyages, sentiments, médias et société, avec synonymes et expressions courantes.","Vocabulaire B2 : économie, environnement, culture et débats, avec collocations et nuances d'usage.","Vocabulaire C1 : vocabulaire précis des études et du travail, registres de langue et expressions idiomatiques.","Vocabulaire C2 : nuances fines, style, argumentation avancée et vocabulaire spécialisé."];
+function bookCard(kind,b,idx){
+ return `<article class="book"><div class="top"><span class="lvl" style="background:${b[2]}">${b[0]}</span><span><h3>Livre de ${kind} ${b[0]}</h3><div class="bsub">${b[0]} · ${b[1]}</div></span></div><p>${kind=='Vocabulaire'?VOCAB[idx]:b[3]}</p><div class="foot"><span class="price">5 000 Ar <small style="font-size:13px;color:#c7d3e6">PDF</small></span><span><a class="order" target="_blank" rel="noopener" href="${wa('Salama, te hividy ny boky '+kind+' '+b[0]+' (PDF 5 000 Ar) aho.')}">Commander PDF</a> <a class="order ghost2" target="_blank" rel="noopener" href="${wa('Salama, te hividy ny boky '+kind+' '+b[0]+' imprimé (20 000 Ar) aho.')}">Imprimé 20 000 Ar</a></span></div></article>`}
+function boky(){
+ let filtre='Rehetra';
+ const draw=()=>{
+  const kinds=filtre=='Rehetra'?['Grammaire','Vocabulaire']:[filtre];
+  app.innerHTML=`<section class="boky"><div class="kicker">BIBLIOTHÈQUE FPT</div><h2>Grammaire &amp; Vocabulaire Français–Malgache</h2><p>La Grammaire est organisée en six livres A1–C2. Le Vocabulaire est proposé dans une collection séparée. Chaque titre existe en PDF et en livre imprimé.</p>
+  <div class="prices"><div><small>Chaque PDF</small><b>5 000 Ar</b></div><div><small>Chaque livre imprimé</small><b>20 000 Ar</b></div></div>
+  <article class="book hot"><div class="top"><span class="lvl" style="background:#ffc61a">★</span><span><h3>Conjugaison française expliquée en malagasy</h3><div class="bsub">80 pejy · lesona 30 · ho an'ny olon-drehetra</div></span></div>
+  <p>Ny conjugaison rehetra hazavaina amin'ny teny malagasy, miaraka amin'ny sary, flèches ary exercices. Pejy 5 voalohany maimaim-poana raha manoratra BOKY ianao.</p>
+  <div class="foot"><span class="price">10 000 Ar</span><span>
+  <a class="order ghost2" href="#gratuit">🎁 Vakio ny pejy 5 gratuit</a>
+  <a class="order" target="_blank" rel="noopener" href="${wa('Salama, te hividy ny boky Conjugaison française expliquée en malagasy (10 000 Ar) aho.')}">Commander</a></span></div></article>
+  <div class="tools" role="group" aria-label="Filtrer les livres">${['Rehetra','Grammaire','Vocabulaire'].map(f=>`<button class="fbtn ${f==filtre?'on':''}" data-f="${f}">${f}</button>`).join('')}</div>
+  ${kinds.map(k=>`<h2 style="font-size:24px">${k} — 6 PDF A1 à C2</h2><p>5 000 Ar par niveau · imprimé 20 000 Ar</p><div class="books">${BOOKS.map((b,bi)=>bookCard(k,b,bi)).join('')}</div>`).join('')}
+  <p style="text-align:center">📲 WhatsApp : 033 79 440 03 · ✉️ francaispourtousmg@gmail.com</p></section>
+  <section class="blk"><h2>🛒 Ahoana no manafatra?</h2><div class="steps">
+  <div class="card"><div class="emoji">1️⃣</div><h3>Safidio ny boky</h3><p>Tsindrio « Commander » : hisokatra ny WhatsApp miaraka amin'ny hafatra efa voasoratra.</p></div>
+  <div class="card"><div class="emoji">2️⃣</div><h3>Aloavy amin'ny mobile money</h3><p>MVola, Orange Money na Airtel Money. Ny numéro dia omena anao ao amin'ny WhatsApp.</p></div>
+  <div class="card"><div class="emoji">3️⃣</div><h3>Raiso ny boky</h3><p>Ny PDF dia alefa WhatsApp na email. Ny imprimé dia ifanarahana ny fanaterana.</p></div>
+  </div></section>`;
+  document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filtre=b.dataset.f;draw()})};
+ draw();scrollTo(0,0)}
+
+function gratuit(){
+ let pg=1;const N=5;
+ const draw=()=>{
+ app.innerHTML=`<section class="gratuit"><span class="badge-free">🎁 BOKY GRATUIT · MAIMAIM-POANA</span>
+ <h2>Conjugaison française expliquée en malagasy</h2>
+ <p>Pejy 5 voalohany amin'ny boky feno (80 pejy · lesona 30 · 10 000 Ar). Vakio eto, pejy isaky ny pejy.</p>
+ <div class="reader"><img id="pg-img" src="pages/pejy-${pg}.jpg" alt="Pejy ${pg} amin'ny boky gratuit">
+ <div class="pnav"><button class="btn alt" id="pg-prev" ${pg==1?'disabled style="opacity:.4"':''}>← Teo aloha</button>
+ <b>Pejy ${pg} / ${N}</b>
+ <button class="btn gold" id="pg-next" ${pg==N?'disabled style="opacity:.4"':''}>Manaraka →</button></div>
+ <div class="thumbs">${[1,2,3,4,5].map(i=>`<button data-pg="${i}" class="${i==pg?'on':''}" aria-label="Pejy ${i}"><img src="pages/pejy-${i}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
+ </div>
+ <div class="ctas"><a class="btn gold" href="Boky-Gratuit-Pejy-5-Conjugaison.pdf" download>⬇ Alao ny PDF gratuit (658 Ko)</a>
+ <a class="btn alt" target="_blank" rel="noopener" href="${wa('Salama, te hividy ny boky Conjugaison française expliquée en malagasy feno (80 pejy, 10 000 Ar) aho.')}">🛒 Boky feno 10 000 Ar</a>
+ <a class="btn ghost" style="color:#ffd76a;border-color:#f5b921" target="_blank" rel="noopener" href="${wa('BOKY — Salama, nahazo ny pejy 5 gratuit aho, manana fanontaniana.')}">💬 WhatsApp 033 79 440 03</a></div>
+ </section>
+ <section class="blk"><h2>📚 Inona no ao anatin'ny boky feno?</h2><div class="grid">
+ <div class="card"><div class="emoji">📖</div><h3>Lesona 30</h3><p>Présent, passé, futur, subjonctif… hazavaina amin'ny teny malagasy, tsikelikely.</p></div>
+ <div class="card"><div class="emoji">✏️</div><h3>Exercices + corrigés</h3><p>Fanazaran-tena isaky ny lesona, miaraka amin'ny valiny marina.</p></div>
+ <div class="card"><div class="emoji">🎨</div><h3>Sary sy dialogues</h3><p>Caricatures sy resaka andavanandro hahamora ny fitadidiana.</p></div>
+ </div></section>`;
+ const go=n=>{pg=Math.min(N,Math.max(1,n));draw()};
+ const pv=$('#pg-prev'),nx=$('#pg-next');
+ if(pv)pv.onclick=()=>go(pg-1);if(nx)nx.onclick=()=>go(pg+1);
+ document.querySelectorAll('[data-pg]').forEach(b=>b.onclick=()=>go(+b.dataset.pg))};
+ draw();scrollTo(0,0)}
+function route(){
+ const h=location.hash;
+ const nav=h=='#gratuit'?'gratuit':h=='#boky'?'boky':h=='#flashcards'?'flash':h=='#quiz'?'quiz':'home';
+ document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav==nav));
+ if(h=='#gratuit')return gratuit();
+ if(h=='#boky')return boky();
+ if(h=='#flashcards')return flashcards();
+ if(h=='#quiz')return quizGeneral();
+ if(h=='#programme')return programme();
+ if(h=='#faq')return faq();
+ const m=/^#l(\d+)$/.exec(h);const i=m?+m[1]-1:-1;
+ i>=0&&i<L.length?lesson(i):home()}
+try{const th=localStorage.getItem('fpt-theme');if(th)document.documentElement.dataset.theme=th}catch(e){}
+$('#theme').onclick=()=>{
+ const cur=document.documentElement.dataset.theme=='dark'?'light':'dark';
+ document.documentElement.dataset.theme=cur;
+ $('#theme').textContent=cur=='dark'?'☀️':'🌙';
+ try{localStorage.setItem('fpt-theme',cur)}catch(e){}};
+if(document.documentElement.dataset.theme=='dark')$('#theme').textContent='☀️';
+addEventListener('hashchange',route);route();
+
+/* ===== V5 UI/UX JS ===== */
+(function(){
+ const toast=document.createElement('div');toast.id='toast';toast.setAttribute('role','status');document.body.appendChild(toast);
+ let tt;window.fptToast=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2200)};
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const io=('IntersectionObserver' in window&&!reduced)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -30px'}):null;
+ function enhance(){
+  const els=document.querySelectorAll('.card,.stat,.les,.q,.book,details,.hero,.gratuit,.boky,.fcard,.empty,section.blk>h2');
+  els.forEach((el,i)=>{if(el.dataset.rv)return;el.dataset.rv=1;el.classList.add('rv');el.style.setProperty('--d',Math.min(i%8,7)*55+'ms');io?io.observe(el):el.classList.add('in')});
+  document.querySelectorAll('.btn,.order,.fbtn').forEach(b=>{if(b.dataset.rip)return;b.dataset.rip=1;b.addEventListener('click',e=>{if(reduced)return;const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height),sp=document.createElement('span');sp.className='ripple';sp.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.appendChild(sp);setTimeout(()=>sp.remove(),600)})});
+  const fc=document.querySelector('.fcard');if(fc&&!fc.dataset.flip){fc.dataset.flip=1;fc.addEventListener('click',()=>{fc.classList.remove('flip');void fc.offsetWidth;fc.classList.add('flip')})}
+  const pg=document.querySelector('#pg-img');if(pg&&!pg.dataset.turn){pg.dataset.turn=1;document.querySelectorAll('#pg-prev,#pg-next,[data-pg]').forEach(b=>b.addEventListener('click',()=>pg.classList.add('turn')))}
+ }
+ new MutationObserver(()=>requestAnimationFrame(enhance)).observe(document.querySelector('#app'),{childList:true,subtree:false});
+ enhance();
+ document.addEventListener('click',e=>{const a=e.target.closest('a[download]');if(a)fptToast('⬇ Téléchargement du PDF gratuit…')});
+})();
+</script></body></html>
