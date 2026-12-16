@@ -210,6 +210,13 @@ tr{transition:background .15s}tr:hover td{background:rgba(245,185,33,.08)}
 @keyframes sk{to{background-position:-200% 0}}
 @media(max-width:680px){main{padding:16px 12px 56px}.card,.stat{padding:14px}.les{padding:14px}.book .foot{flex-wrap:wrap}.order{padding:12px 16px}.hero{padding:30px 14px 22px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+/* V6 correction boutons (captures Benjamin 21:07) */
+header{color:#FAF5EA}header a{color:#FAF5EA}
+.book .foot{flex-wrap:wrap}
+.book .foot>span:last-child{display:flex;gap:10px;flex-wrap:wrap;flex:1 1 320px;justify-content:flex-end}
+.order{display:inline-flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;flex:1 1 170px;min-height:52px;white-space:normal}
+@media(max-width:680px){.book .foot{flex-direction:column;align-items:stretch}.book .foot>span:last-child{flex-direction:column;justify-content:stretch}.order{flex:none;width:100%}}
 </style></head><body>
 <header><a href="#">📖 FRANÇAIS POUR TOUS</a><span><span id="pg"></span> <button id="theme" aria-label="Changer le thème clair / sombre" style="background:rgba(255,255,255,.15);color:inherit;border:0;border-radius:10px;width:38px;height:38px">🌙</button></span></header>
 <main id="app"></main>
