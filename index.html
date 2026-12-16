@@ -278,6 +278,19 @@ td:first-child{color:#1E7A46}
 .bnav{background:#14532D;border-top:3px solid #A3D426}
 .bnav a{color:#DCE8D2}.bnav a.on{color:#A3D426;background:#1B6B3A;box-shadow:inset 0 3px 0 #A3D426}
 #toast{background:#14532D;color:#A3D426;border:1px solid rgba(163,212,38,.6)}
+
+/* Boky 5 gratuit : bibliothèque */
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:18px 0}
+.bcard{background:var(--card,#fff);border:2px solid #cfe3c8;border-radius:20px;overflow:hidden;box-shadow:0 10px 26px rgba(20,83,45,.12);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
+.bcard:hover{transform:translateY(-5px);border-color:#2E9E63;box-shadow:0 20px 40px rgba(20,83,45,.22)}
+.bcard img.cover{width:100%;aspect-ratio:900/1273;object-fit:cover;display:block}
+.bcard .bin{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.bcard h3{margin:0;font-size:16px;line-height:1.25;color:#14532D}
+.bcard p{margin:0;font-size:13px;opacity:.8;flex:1}
+.bcard .bmeta{font-size:12px;font-weight:900;color:#2E9E63;letter-spacing:.5px}
+.bcard .bacts{display:grid;gap:8px;margin-top:6px}
+.bcard .bacts .btn{padding:10px 8px;font-size:14px;text-align:center}
+@media(max-width:680px){.bgrid{grid-template-columns:repeat(2,1fr);gap:12px}.bcard h3{font-size:14px}}
 </style></head><body>
 <header><a href="#">📖 FRANÇAIS POUR TOUS</a><span><span id="pg"></span> <button id="theme" aria-label="Changer le thème clair / sombre" style="background:rgba(255,255,255,.15);color:inherit;border:0;border-radius:10px;width:38px;height:38px">🌙</button></span></header>
 <main id="app"></main>
@@ -327,7 +340,7 @@ function home(){
  <div class="bar" role="progressbar" aria-valuenow="${Math.round(d/L.length*100)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${d/L.length*100}%"></i></div>
  <p><b>${d}</b> / ${L.length} leçons réussies</p>
  <div class="ctas"><a class="btn" href="#l${next+1}">▶ ${d?'Tohizo':'Atombohy'} : ${L[next].t}</a>
- <a class="btn gold" href="#gratuit">🎁 Boky gratuit — pejy 5</a>
+ <a class="btn gold" href="#gratuit">🎁 Boky 5 maimaim-poana</a>
  <a class="btn alt" href="#boky">🛒 Boky A1–C2</a>
  <button class="btn ghost" id="share">↗ Zarao amin'ny namana</button></div></div>
  <div class="stats">
@@ -337,13 +350,13 @@ function home(){
  <div class="stat"><b>5 000 Ar</b><small>PDF isaky ny niveau</small></div></div>
 
  <section class="gratuit"><div class="gwrap">
- <div class="cover3d"><img src="pages/pejy-1.jpg" alt="Couverture du livre gratuit Conjugaison française expliquée en malagasy" loading="lazy"></div>
+ <div class="cover3d"><img src="livres/1-vocabulaire-essentiel/p1.jpg" alt="Couverture du livre gratuit Vocabulaire essentiel" loading="lazy"></div>
  <div><span class="badge-free">🎁 MAIMAIM-POANA · GRATUIT</span>
- <h2>Boky gratuit : pejy 5 voalohany</h2>
- <p><b>« Conjugaison française expliquée en malagasy »</b> — vakio eto avy hatrany ny pejy 5 voalohany, na alao ny PDF. Tsy mila mandoa, tsy mila misoratra anarana.</p>
- <ul class="glist"><li>Fanazavana amin'ny teny malagasy</li><li>Sary sy dialogues mora tadidy</li><li>Exercices miaraka amin'ny corrigés</li></ul>
- <div class="ctas" style="justify-content:flex-start"><a class="btn gold" href="#gratuit">📖 Vakio izao</a>
- <a class="btn alt" href="Boky-Gratuit-Pejy-5-Conjugaison.pdf" download>⬇ Alao ny PDF (658 Ko)</a></div></div>
+ <h2>Boky 5 maimaim-poana</h2>
+ <p><b>Vocabulaire · Grammaire · Conjugaison · Phrases du quotidien · Erreurs fréquentes</b> — boky 5, pejy 6 avy, vakio eto avy hatrany na alao ny PDF. Tsy mila mandoa, tsy mila misoratra anarana.</p>
+ <ul class="glist"><li>Boky 5 · pejy 30 maimaim-poana</li><li>Fanazavana amin'ny teny malagasy</li><li>Exercices miaraka amin'ny valiny</li></ul>
+ <div class="ctas" style="justify-content:flex-start"><a class="btn gold" href="#gratuit">📖 Vakio ny boky 5</a>
+ <a class="btn alt" href="Boky-Gratuit-Pejy-5-Conjugaison.pdf" download>⬇ Bonus : pejy 5 Conjugaison (658 Ko)</a></div></div>
  </div></section>
  <section class="blk"><h2>🌞 Teny androany · Mot du jour</h2>
  <div class="card" style="text-align:center"><div style="font-size:30px;font-weight:900">${mot[0]}</div><p>${mot[1]}</p>
@@ -429,7 +442,7 @@ function faq(){
  const F=[
  ["Ahoana no hividianana boky?","Tsindrio « Commander » eo amin'ny boky tianao: hisokatra ny WhatsApp (033 79 440 03) miaraka amin'ny hafatra efa voasoratra. Alefaso fotsiny dia hovalianay ianao."],
  ["Ohatrinona ny boky?","PDF Grammaire na Vocabulaire : 5 000 Ar isaky ny niveau A1–C2. Livre imprimé : 20 000 Ar. Boky Conjugaison feno (80 pejy) : 10 000 Ar."],
- ["Inona ilay pejy 5 maimaim-poana?","Soraty BOKY ao amin'ny commentaire ao amin'ny pejy Facebook, na tsindrio ny bokotra 🎁 eto, dia alefanay aminao ny pejy 5 voalohany amin'ny boky conjugaison, maimaim-poana."],
+ ["Inona ireo boky maimaim-poana?","Boky 5 maimaim-poana (pejy 6 avy) : Vocabulaire, Grammaire A1, Conjugaison, Phrases du quotidien ary Erreurs fréquentes. Tsindrio ny bokotra 🎁 GRATUIT eto ambany, vakio avy hatrany na alao ny PDF. Misy koa ny pejy 5 voalohany amin'ny boky Conjugaison feno, maimaim-poana."],
  ["Ahoana ny fandoavana?","Amin'ny mobile money (MVola, Orange Money, Airtel Money). Ny numéro fandoavana dia omena anao ao amin'ny WhatsApp rehefa manafatra ianao."],
  ["Ahoana no ahazoako ny boky?","Ny PDF dia alefa aminao ao amin'ny WhatsApp na email rehefa voamarina ny fandoavana. Ny livre imprimé kosa dia ifanarahana ao amin'ny WhatsApp ny fanaterana."],
  ["Ho an'iza ity site ity?","Ho an'ny Malagasy rehetra te hahay teny frantsay: mpianatra, mpiasa, ary izay manomana fanadinana na asa. Ny fanazavana dia amin'ny teny malagasy."]];
@@ -469,31 +482,53 @@ function boky(){
   document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filtre=b.dataset.f;draw()})};
  draw();scrollTo(0,0)}
 
+const LIVRES5=[
+ {slug:"1-vocabulaire-essentiel",t:"1 · Vocabulaire essentiel",d:"Famille · École · Maison · Sentiments",ko:"572 Ko"},
+ {slug:"2-grammaire-facile-a1",t:"2 · Grammaire facile A1",d:"Être · Avoir · Articles · Questions",ko:"576 Ko"},
+ {slug:"3-conjugaison-facile",t:"3 · Conjugaison facile",d:"Présent · Futur proche · Passé composé",ko:"601 Ko"},
+ {slug:"4-phrases-du-quotidien",t:"4 · Phrases du quotidien",d:"Salutations · Marché · Voyage · Téléphone",ko:"633 Ko"},
+ {slug:"5-erreurs-frequentes-quiz",t:"5 · Erreurs fréquentes + Quiz",d:"Avant / Après · Quiz · Corrigés",ko:"604 Ko"}];
 function gratuit(){
- let pg=1;const N=5;
+ let sel=-1,pg=1;const N=6;
  const draw=()=>{
- app.innerHTML=`<section class="gratuit"><span class="badge-free">🎁 BOKY GRATUIT · MAIMAIM-POANA</span>
- <h2>Conjugaison française expliquée en malagasy</h2>
- <p>Pejy 5 voalohany amin'ny boky feno (80 pejy · lesona 30 · 10 000 Ar). Vakio eto, pejy isaky ny pejy.</p>
- <div class="reader"><img id="pg-img" src="pages/pejy-${pg}.jpg" alt="Pejy ${pg} amin'ny boky gratuit">
- <div class="pnav"><button class="btn alt" id="pg-prev" ${pg==1?'disabled style="opacity:.4"':''}>← Teo aloha</button>
- <b>Pejy ${pg} / ${N}</b>
- <button class="btn gold" id="pg-next" ${pg==N?'disabled style="opacity:.4"':''}>Manaraka →</button></div>
- <div class="thumbs">${[1,2,3,4,5].map(i=>`<button data-pg="${i}" class="${i==pg?'on':''}" aria-label="Pejy ${i}"><img src="pages/pejy-${i}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
- </div>
- <div class="ctas"><a class="btn gold" href="Boky-Gratuit-Pejy-5-Conjugaison.pdf" download>⬇ Alao ny PDF gratuit (658 Ko)</a>
- <a class="btn alt" target="_blank" rel="noopener" href="${wa('Salama, te hividy ny boky Conjugaison française expliquée en malagasy feno (80 pejy, 10 000 Ar) aho.')}">🛒 Boky feno 10 000 Ar</a>
- <a class="btn ghost" style="color:#14532D;border-color:#2E9E63" target="_blank" rel="noopener" href="${wa('BOKY — Salama, nahazo ny pejy 5 gratuit aho, manana fanontaniana.')}">💬 WhatsApp 033 79 440 03</a></div>
- </section>
- <section class="blk"><h2>📚 Inona no ao anatin'ny boky feno?</h2><div class="grid">
- <div class="card"><div class="emoji">📖</div><h3>Lesona 30</h3><p>Présent, passé, futur, subjonctif… hazavaina amin'ny teny malagasy, tsikelikely.</p></div>
- <div class="card"><div class="emoji">✏️</div><h3>Exercices + corrigés</h3><p>Fanazaran-tena isaky ny lesona, miaraka amin'ny valiny marina.</p></div>
- <div class="card"><div class="emoji">🎨</div><h3>Sary sy dialogues</h3><p>Caricatures sy resaka andavanandro hahamora ny fitadidiana.</p></div>
- </div></section>`;
- const go=n=>{pg=Math.min(N,Math.max(1,n));draw()};
- const pv=$('#pg-prev'),nx=$('#pg-next');
- if(pv)pv.onclick=()=>go(pg-1);if(nx)nx.onclick=()=>go(pg+1);
- document.querySelectorAll('[data-pg]').forEach(b=>b.onclick=()=>go(+b.dataset.pg))};
+  if(sel<0){
+   app.innerHTML=`<section class="gratuit"><span class="badge-free">🎁 BOKY 5 MAIMAIM-POANA · GRATUIT</span>
+   <h2>Boky 5 maimaim-poana</h2>
+   <p>Pejy 6 avy · fanazavana amin'ny teny malagasy · exercices miaraka amin'ny valiny. Vakio eto avy hatrany, na alao ny PDF. Tsy mila mandoa, tsy mila misoratra anarana.</p>
+   <div class="bgrid">${LIVRES5.map((b,i)=>`<article class="bcard">
+     <img class="cover" src="livres/${b.slug}/p1.jpg" alt="Couverture ${b.t}" loading="lazy">
+     <div class="bin"><span class="bmeta">★ GRATUIT · PEJY 6</span><h3>${b.t}</h3><p>${b.d}</p>
+     <div class="bacts"><button class="btn gold" data-book="${i}">📖 Vakio izao</button>
+     <a class="btn alt" href="livres/${b.slug}.pdf" download>⬇ PDF (${b.ko})</a></div></div></article>`).join('')}</div>
+   <div class="ctas"><a class="btn alt" href="Boky-Gratuit-Pejy-5-Conjugaison.pdf" download>🎁 Bonus : pejy 5 voalohany boky Conjugaison feno (658 Ko)</a>
+   <a class="btn ghost" style="color:#14532D;border-color:#2E9E63" target="_blank" rel="noopener" href="${wa('BOKY — Salama, nahazo ny boky 5 gratuit aho, manana fanontaniana.')}">💬 WhatsApp 033 79 440 03</a></div>
+   </section>
+   <section class="blk"><h2>📚 Te hanohy ve ianao ?</h2><div class="grid">
+   <div class="card"><div class="emoji">📖</div><h3>Boky A1–C2</h3><p>Grammaire sy Vocabulaire : PDF 5 000 Ar isaky ny niveau, imprimé 20 000 Ar.</p></div>
+   <div class="card"><div class="emoji">✏️</div><h3>Conjugaison 80 pejy</h3><p>Lesona 30 hazavaina amin'ny teny malagasy : 10 000 Ar.</p></div>
+   <div class="card"><div class="emoji">🛒</div><h3>Commander</h3><p>Tsindrio BOKY ambany, na alefaso WhatsApp 033 79 440 03.</p></div>
+   </div></section>`;
+   document.querySelectorAll('[data-book]').forEach(b=>b.onclick=()=>{sel=+b.dataset.book;pg=1;draw();scrollTo(0,0)});
+   return;
+  }
+  const b=LIVRES5[sel];
+  app.innerHTML=`<section class="gratuit"><span class="badge-free">🎁 BOKY GRATUIT · MAIMAIM-POANA</span>
+  <h2>${b.t}</h2><p>${b.d} · pejy 6 · fanazavana amin'ny teny malagasy.</p>
+  <div class="reader"><img id="pg-img" src="livres/${b.slug}/p${pg}.jpg" alt="Pejy ${pg} amin'ny boky ${b.t}">
+  <div class="pnav"><button class="btn alt" id="pg-prev" ${pg==1?'disabled style="opacity:.4"':''}>← Teo aloha</button>
+  <b>Pejy ${pg} / ${N}</b>
+  <button class="btn gold" id="pg-next" ${pg==N?'disabled style="opacity:.4"':''}>Manaraka →</button></div>
+  <div class="thumbs">${[1,2,3,4,5,6].map(i=>`<button data-pg="${i}" class="${i==pg?'on':''}" aria-label="Pejy ${i}"><img src="livres/${b.slug}/p${i}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
+  </div>
+  <div class="ctas"><button class="btn alt" id="bk-back">← Boky 5 rehetra</button>
+  <a class="btn gold" href="livres/${b.slug}.pdf" download>⬇ Alao ny PDF gratuit (${b.ko})</a>
+  <a class="btn ghost" style="color:#14532D;border-color:#2E9E63" target="_blank" rel="noopener" href="${wa('Salama, te hividy boky feno aho (A1–C2 PDF 5 000 Ar / Conjugaison 80 pejy 10 000 Ar).')}">🛒 Boky feno · WhatsApp 033 79 440 03</a></div>
+  </section>`;
+  const go=n=>{pg=Math.min(N,Math.max(1,n));draw()};
+  const pv=$('#pg-prev'),nx=$('#pg-next'),bk=$('#bk-back');
+  if(pv)pv.onclick=()=>go(pg-1);if(nx)nx.onclick=()=>go(pg+1);
+  if(bk)bk.onclick=()=>{sel=-1;draw();scrollTo(0,0)};
+  document.querySelectorAll('[data-pg]').forEach(x=>x.onclick=()=>go(+x.dataset.pg))};
  draw();scrollTo(0,0)}
 function route(){
  const h=location.hash;
